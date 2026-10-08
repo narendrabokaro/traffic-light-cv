@@ -1,3 +1,4 @@
+# Local training script - Requires high end GPU
 from ultralytics import YOLO
 import os
 
