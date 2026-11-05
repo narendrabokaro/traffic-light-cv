@@ -1,3 +1,4 @@
+// Dashboard for Traffic light Assistance designed using Arduino Nano and it will interact with main system using serial communication from Nano to Orange Pi 5 Pro.
 // --- PIN DEFINITIONS ---
 const int BTN_PIN = 2;
 const int BUZZER_PIN = 3;
