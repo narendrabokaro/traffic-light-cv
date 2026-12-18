@@ -156,4 +156,4 @@ def run_pipeline(video_path, model_path="best.pt", sound_path="beep.wav", output
     print(f"Finished! Output saved to: {output_path}")
 
 if __name__ == "__main__":
-    run_pipeline("dashcam.ts")
+    run_pipeline("dashcam.mp4")
